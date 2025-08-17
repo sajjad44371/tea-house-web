@@ -1,0 +1,84 @@
+/*Extra small devices (portrait phones, less than 576px)*/
+@media (max-width: 575.98px) { 
+    /* banner  */
+    .banner, .featured{
+        margin-top: 40px;
+    }
+    .banner-text{
+        margin-top: 80px;
+        padding: 0 10px;
+    }
+    .banner-text h1{
+        font-size: 40px;
+        line-height: 56px;
+    }
+    .banner-text button{
+        padding: 15px;
+        font-size: 1rem;
+    }
+    .banner-img img{
+        left: 0;
+    }
+    .rating{
+        width: 200px;
+        height: 80px;
+        position: absolute;
+        bottom: -70px;
+        left: 70px;
+    }
+    .rating-left{
+        font-size: 24px;
+    }
+    .rating-right h3{
+        font-size: 20px;
+    }
+    .rating-right p{
+        font-size: 14px;
+    }
+ }
+
+/*Small devices (landscape phones, 576px and up)*/
+@media (min-width: 576px) and (max-width: 767.98px) { 
+    /* banner  */
+    .banner, .featured{
+        margin: 0 auto;
+    }
+    .banner-text{
+        margin-top: 80px;
+    }
+    .banner-text h1{
+        font-size: 56px;
+        line-height: 70px;
+    }
+ }
+
+/*Medium devices (tablets, 768px and up)*/
+@media (min-width: 768px) and (max-width: 991.98px) { 
+    /* banner  */
+    .banner, .featured{
+        margin: 0 auto;
+    }
+    .banner-text{
+        margin-top: 80px;
+    }
+    .rating{
+        position: absolute;
+        bottom: -30px;
+        left: 110px;
+    }
+ }
+
+/*Large devices (desktops, 992px and up)*/
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+    
+ }
+
+/* Extra large devices (desktops, 1200px and up)*/
+@media (min-width: 1200px) and (max-width: 1399.98px) { 
+    
+ }
+
+/*Extra extra large devices (large desktops, 1400px and up)*/
+@media (min-width: 1400px) { 
+    
+ }
