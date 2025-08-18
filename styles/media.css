@@ -47,6 +47,15 @@
     .section-header p{
         margin: 20px 0;
     }
+
+    /* great tea  */
+    .great-tea-right h2{
+        font-size: 32px;
+        line-height: 40px;
+    }
+    .great-tea-right, .great-tea-left{
+        padding: 0 10px;
+    }
  }
 
 /*Small devices (landscape phones, 576px and up)*/
@@ -66,6 +75,15 @@
     /* featured  */
     .featured{
         margin: 80px auto 0px auto;
+    }
+
+    * great tea  */
+    .great-tea-right h2{
+        font-size: 56px;
+        line-height: 70px;
+    }
+    .great-tea-right, .great-tea-left{
+        padding: 0 10px;
     }
  }
 
